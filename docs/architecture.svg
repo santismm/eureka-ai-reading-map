@@ -1,0 +1,50 @@
+<svg viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg" font-family="Inter, 'Space Grotesk', system-ui, sans-serif">
+  <rect width="1000" height="600" fill="#070a13"/>
+  <rect x="12" y="12" width="976" height="576" rx="18" fill="#0b0f19" stroke="#1b2336"/>
+
+  <text x="44" y="58" fill="#f8fafc" font-size="26" font-weight="700">eureka-ai-reading-map</text>
+  <text x="44" y="84" fill="#93a1b8" font-size="14">Structured data -&gt; generator -&gt; browsable map &amp; topic graph</text>
+
+  <!-- Stage 1: data -->
+  <text x="44" y="150" fill="#5d6b85" font-size="12" font-weight="700" letter-spacing="1">DATA</text>
+  <rect x="44" y="166" width="230" height="84" rx="12" fill="#0f1525" stroke="#2a3550"/>
+  <text x="62" y="200" fill="#dbe2ee" font-size="15" font-weight="700" font-family="'JetBrains Mono', monospace">readings.yaml</text>
+  <text x="62" y="224" fill="#93a1b8" font-size="12">11 originals (article / video / podcast)</text>
+
+  <rect x="44" y="266" width="230" height="84" rx="12" fill="#0f1525" stroke="#2a3550"/>
+  <text x="62" y="300" fill="#dbe2ee" font-size="15" font-weight="700" font-family="'JetBrains Mono', monospace">foundations.yaml</text>
+  <text x="62" y="324" fill="#93a1b8" font-size="12">10 foundational refs, by theme</text>
+
+  <!-- arrows to generator -->
+  <line x1="274" y1="208" x2="372" y2="270" stroke="#2a3550" stroke-width="2"/>
+  <line x1="274" y1="308" x2="372" y2="300" stroke="#2a3550" stroke-width="2"/>
+  <text x="300" y="246" fill="#5d6b85" font-size="12" font-family="'JetBrains Mono', monospace">-&gt;</text>
+
+  <!-- Stage 2: generator -->
+  <text x="382" y="150" fill="#5d6b85" font-size="12" font-weight="700" letter-spacing="1">GENERATOR</text>
+  <rect x="382" y="232" width="236" height="116" rx="14" fill="#0f1525" stroke="#22d3ee" stroke-width="2"/>
+  <text x="500" y="270" fill="#f8fafc" font-size="16" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', monospace">reading_map</text>
+  <text x="500" y="294" fill="#93a1b8" font-size="12" text-anchor="middle">model · render · cli</text>
+  <text x="500" y="320" fill="#93a1b8" font-size="12" text-anchor="middle">group by topic · count</text>
+
+  <!-- arrows to outputs -->
+  <line x1="618" y1="270" x2="726" y2="210" stroke="#2a3550" stroke-width="2"/>
+  <line x1="618" y1="310" x2="726" y2="370" stroke="#2a3550" stroke-width="2"/>
+  <text x="648" y="252" fill="#5d6b85" font-size="12" font-family="'JetBrains Mono', monospace">-&gt;</text>
+
+  <!-- Stage 3: outputs -->
+  <text x="726" y="150" fill="#5d6b85" font-size="12" font-weight="700" letter-spacing="1">OUTPUT</text>
+  <rect x="726" y="166" width="230" height="84" rx="12" fill="#0f1525" stroke="#10b981" stroke-width="2"/>
+  <text x="744" y="200" fill="#dbe2ee" font-size="15" font-weight="700" font-family="'JetBrains Mono', monospace">READING-MAP.md</text>
+  <text x="744" y="224" fill="#93a1b8" font-size="12">curated map, grouped by topic</text>
+
+  <rect x="726" y="328" width="230" height="84" rx="12" fill="#0f1525" stroke="#3b82f6" stroke-width="2"/>
+  <text x="744" y="362" fill="#dbe2ee" font-size="15" font-weight="700" font-family="'JetBrains Mono', monospace">topic map (SVG)</text>
+  <text x="744" y="386" fill="#93a1b8" font-size="12">nodes sized by count</text>
+
+  <!-- footer band -->
+  <line x1="44" y1="470" x2="956" y2="470" stroke="#1b2336"/>
+  <text x="44" y="510" fill="#22d3ee" font-size="13" font-weight="700">EUREKA — AI &amp; Tech for Business</text>
+  <text x="44" y="534" fill="#93a1b8" font-size="12">Reproducible: edit YAML, run `readingmap build`, commit the rendered map.</text>
+  <text x="956" y="534" fill="#5d6b85" font-size="12" text-anchor="end">santismm.com</text>
+</svg>

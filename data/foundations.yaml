@@ -1,0 +1,44 @@
+# Foundational references worth reading alongside Santiago's pieces.
+# Grouped by theme. Every entry is a real, well-known source with its
+# canonical arXiv ID or official URL. Nothing here is invented.
+- theme: Agents
+  items:
+    - title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+      source: "arXiv:2210.03629"
+      url: "https://arxiv.org/abs/2210.03629"
+    - title: "Toolformer: Language Models Can Teach Themselves to Use Tools"
+      source: "arXiv:2302.04761"
+      url: "https://arxiv.org/abs/2302.04761"
+    - title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
+      source: "arXiv:2303.11366"
+      url: "https://arxiv.org/abs/2303.11366"
+
+- theme: RAG & reasoning
+  items:
+    - title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+      source: "arXiv:2005.11401"
+      url: "https://arxiv.org/abs/2005.11401"
+    - title: "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+      source: "arXiv:2201.11903"
+      url: "https://arxiv.org/abs/2201.11903"
+
+- theme: Foundation models
+  items:
+    - title: "Attention Is All You Need"
+      source: "arXiv:1706.03762"
+      url: "https://arxiv.org/abs/1706.03762"
+    - title: "On the Opportunities and Risks of Foundation Models"
+      source: "arXiv:2108.07258"
+      url: "https://arxiv.org/abs/2108.07258"
+
+- theme: Responsible AI & governance
+  items:
+    - title: "Model Cards for Model Reporting"
+      source: "arXiv:1810.03993"
+      url: "https://arxiv.org/abs/1810.03993"
+    - title: "NIST AI Risk Management Framework (AI RMF 1.0)"
+      source: "NIST"
+      url: "https://www.nist.gov/itl/ai-risk-management-framework"
+    - title: "EU AI Act — Regulation (EU) 2024/1689"
+      source: "EUR-Lex"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"

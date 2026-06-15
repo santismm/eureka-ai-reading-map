@@ -1,0 +1,90 @@
+# Santiago Santa María Morales — own published work.
+# Brand: EUREKA — AI & Tech for Business.
+# Every entry is real; titles and URLs are verbatim.
+- id: rise-of-agentic-ai
+  title: "The Rise of Agentic AI"
+  date: "2025-04-09"
+  kind: article
+  topics: ["Agentic AI", "Business Strategy"]
+  host: "EUREKA · Substack"
+  url: "https://santismm.substack.com/p/the-rise-of-agentic-ai"
+
+- id: how-genai-impacts-business
+  title: "How GenAI Impacts Business?"
+  date: "2023-12-21"
+  kind: article
+  topics: ["Generative AI", "Business Strategy"]
+  host: "Medium"
+  url: "https://medium.com/@santismm/how-genai-impact-business-157238231948"
+
+- id: volando-alto-sky-airlines
+  title: "Volando Alto con la Tecnología: una charla con Felipe Izquierdo, CTO de Sky Airlines"
+  date: "2024-11-01"
+  kind: video
+  topics: ["Conversational AI", "Business Strategy"]
+  host: "NTT DATA LATAM · YouTube"
+  url: "https://www.youtube.com/watch?v=el8E6AsMeUI"
+
+- id: cognitive-architecture-emergent
+  title: "Cognitive Architecture and Emergent Phenomena in Advanced AI"
+  date: "2025-06-07"
+  kind: article
+  topics: ["Cognitive Architecture", "Foundation Models", "Research"]
+  host: "EUREKA · Substack"
+  url: "https://santismm.substack.com/p/cognitive-architecture-and-emergent"
+
+- id: innovating-customer-experiences
+  title: "Innovating Customer Experiences & Empowering Brands Through AI"
+  date: "2024-04-01"
+  kind: podcast
+  topics: ["Conversational AI", "Generative AI", "Customer Experience"]
+  host: "DevReady Podcast"
+  url: "https://www.youtube.com/watch?v=eC66YJDR8yA"
+
+- id: era-of-generative-ai-lmms
+  title: "The Era of Generative AI: How Large Multimodal Models are Reshaping Industries in 2024"
+  date: "2024-01-11"
+  kind: article
+  topics: ["Generative AI", "Foundation Models"]
+  host: "Medium"
+  url: "https://medium.com/@santismm/the-era-of-generative-ai-how-large-multimodal-models-are-reshaping-industries-in-2024-fe62ae1678ab"
+
+- id: rethinking-the-ai-pause
+  title: "Rethinking the AI Pause: Potential Pitfalls and Unintended Consequences"
+  date: "2023-04-06"
+  kind: article
+  topics: ["AI Strategy", "Policy"]
+  host: "LinkedIn"
+  url: "https://www.linkedin.com/pulse/rethinking-ai-pause-potential-pitfalls-unintended-santiago"
+
+- id: next-generation-self-improvement
+  title: "The next generation of AI: Self-Improvement and Autonomous Learning"
+  date: "2025-05-30"
+  kind: article
+  topics: ["Foundation Models", "Agentic AI", "Research"]
+  host: "EUREKA · Substack"
+  url: "https://santismm.substack.com/p/the-next-generation-of-ai-self-improvement"
+
+- id: gpt4-secret-language-of-success
+  title: "Unlock the Secret Language of Success: How GPT-4's Superpowers Are Changing the Game"
+  date: "2023-03-30"
+  kind: article
+  topics: ["Generative AI", "Foundation Models"]
+  host: "LinkedIn"
+  url: "https://www.linkedin.com/pulse/unlock-secret-language-success-how-gpt-4s-superpowers-santiago"
+
+- id: vibe-coding-enterprise-software
+  title: "Vibe Coding in Enterprise Software"
+  date: "2025-04-30"
+  kind: article
+  topics: ["Vibe Coding", "Engineering", "Productivity"]
+  host: "EUREKA · Substack"
+  url: "https://santismm.substack.com/p/vibe-coding-in-enterprise-software"
+
+- id: transformando-negocios-ia-generativa
+  title: "Transformando Negocios con IA Generativa"
+  date: "2024-09-01"
+  kind: video
+  topics: ["Generative AI", "Conversational AI", "Business Strategy"]
+  host: "NTT DATA LATAM · YouTube"
+  url: "https://www.youtube.com/watch?v=Z3UBPqsx6XI"
